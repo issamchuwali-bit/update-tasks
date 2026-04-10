@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <a href="index.html" class="back-btn">← Back to Tasks</a>
+            <h1>Dashboard</h1>
+        </div>
+        <div class="header-right">
+            <button id="darkModeToggle">🌙</button>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </header>
+    <div class="dashboard">
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+        </div>
+        <div class="charts">
+            <canvas id="weeklyChart"></canvas>
+            <canvas id="monthlyChart"></canvas>
+            <canvas id="categoryChart"></canvas>
+        </div>
+        <div class="reports">
+            <h2>Reports</h2>
+            <select id="reportType">
+                <option value="weekly">Weekly</option>
+                <option value="monthly">Monthly</option>
+            </select>
+            <button id="generateReport">Generate Report</button>
+            <div id="reportOutput"></div>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+    <script src="report.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

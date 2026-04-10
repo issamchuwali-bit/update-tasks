@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>To-Do List</h1>
+        <button id="darkModeToggle">🌙</button>
+        <a href="dashboard.html">Dashboard</a>
+        <button id="logoutBtn">Logout</button>
+    </header>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Categories</h2>
+            <ul id="categoryList"></ul>
+            <button id="addCategoryBtn">Add Category</button>
+        </div>
+        <div class="main">
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Search tasks...">
+                <select id="filterCategory">
+                    <option value="">All Categories</option>
+                </select>
+                <select id="filterStatus">
+                    <option value="">All Status</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+                <input type="date" id="filterDate">
+            </div>
+            <div class="task-form">
+                <input type="text" id="taskName" placeholder="Task name" required>
+                <input type="time" id="startTime" required>
+                <input type="time" id="endTime" required>
+                <input type="date" id="taskDate" required>
+                <select id="taskCategory" required></select>
+                <select id="taskPriority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+            <div id="taskList"></div>
+            <button id="exportBtn">Export to CSV</button>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+    <script src="notification.js"></script>
+</body>
+</html>
